@@ -50,7 +50,7 @@ database.sql → Script de base de datos
 
 1. Clonar el repositorio:
 
-git clone https://github.com/TU-USUARIO/php-task-manager.git
+git clone https://github.com/JuanBeracochea/php-task-manager.git
 
 
 2. Crear base de datos en MySQL.
